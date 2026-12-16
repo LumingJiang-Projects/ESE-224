@@ -1,0 +1,87 @@
+1. Class inheritance
+
+Q1: How does a derived class extend the functionality of a base class without modifying the base class itself?
+A: A derived class inherits all accessible members of the base class and can add new members or override existing functions, allowing it to extend behavior without changing the original base class code.
+
+Q2: Why is the IS-A relationship important when deciding whether to use inheritance?
+A: It ensures logical correctness—inheritance should only be used when the derived class truly represents a specialized version of the base class; otherwise, it can lead to poor design and misuse of inheritance.
+
+2. Access specifiers in inheritance
+
+Q1: How do access specifiers affect what members a derived class can access from its base class?
+A: Public and protected members can be accessed in derived classes (depending on inheritance type), while private members cannot be accessed directly.
+
+Q2: What design problem can occur if too many members are declared protected instead of private?
+A: It can break encapsulation by exposing internal details to derived classes, making the code harder to maintain and more prone to errors.
+
+3. Derived class constructors
+
+Q1: Why must the base class constructor be called before the derived class constructor body executes?
+A: Because the base portion of the object must be fully initialized before the derived class can safely use or extend it.
+
+Q2: What happens if a base class does not have a default constructor and the derived class does not explicitly call it?
+A: The program will not compile because the base class constructor must be explicitly invoked.
+
+4. Destructor ordering
+
+Q1: What could go wrong if the base class destructor runs before the derived class destructor?
+A: Resources owned by the derived class might depend on the base class, leading to undefined behavior or resource leaks.
+
+Q2: In what situation is a non-virtual destructor in a base class dangerous?
+A: When deleting a derived object through a base-class pointer, the derived destructor won’t run, causing incomplete cleanup.
+
+5. Static binding
+
+Q1: Why can static binding lead to unexpected behavior in inheritance hierarchies?
+A: Because the function call is determined by the pointer type rather than the actual object type, potentially calling the wrong function.
+
+Q2: How does static binding affect polymorphism?
+A: It prevents true polymorphism since function calls are resolved at compile time rather than runtime.
+
+6. Dynamic binding and virtual functions
+
+Q1: How does dynamic binding enable runtime polymorphism in C++?
+A: It allows the program to decide at runtime which function implementation to call based on the actual object type.
+
+Q2: What role does the vtable play in virtual function calls?
+A: The vtable stores pointers to the correct function implementations, allowing the program to look up and call the appropriate function at runtime.
+
+7. Pure virtual functions and abstract classes
+
+Q1: How do pure virtual functions enforce a design contract in derived classes?
+A: They require derived classes to implement specific functions, ensuring a consistent interface across all subclasses.
+
+Q2: Can a class with a pure virtual function still provide an implementation for that function? Why?
+A: Yes, it can provide an implementation, but the class is still abstract and cannot be instantiated.
+
+8. General tree structure
+
+Q1: How do internal nodes differ from leaf nodes in terms of their role in a tree?
+A: Internal nodes organize and connect the structure by having children, while leaf nodes represent endpoints with no further branches.
+
+Q2: Why is the concept of a root node important in a tree structure?
+A: It serves as the starting point for traversal and defines the hierarchical structure of the tree.
+
+9. Preorder traversal
+
+Q1: Why is preorder traversal useful for copying or recreating a tree?
+A: Because it processes the root before its children, preserving the structure needed to reconstruct the tree.
+
+Q2: How would preorder traversal process a tree where A is the root, B is A’s child, and C is B’s child?
+A: A, B, C.
+
+10. Postorder traversal
+
+Q1: Why is postorder traversal useful for deleting a tree?
+A: Because it processes children before the parent, ensuring all dependent nodes are deleted first.
+
+Q2: How would postorder traversal process the same tree (A → B → C)?
+A: C, B, A.
+
+11. STL std::list
+
+Q1: Why is std::list more efficient than a vector for inserting elements in the middle?
+A: Because it does not require shifting elements; it only updates pointers.
+
+Q2: What trade-off does std::list have compared to std::vector?
+A: It has slower access time since it does not support direct indexing and requires traversal.

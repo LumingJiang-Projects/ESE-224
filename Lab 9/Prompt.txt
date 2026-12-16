@@ -1,0 +1,84 @@
+1. Binary tree structure
+
+Q: What is a binary tree and what are its components?
+A: A binary tree is a structure where each node has at most two children (left and right). The root is the top node, internal nodes have at least one child, and leaf nodes have no children.
+
+Q: How is a linked binary tree represented conceptually in C++?
+A: Each node stores data and references (pointers) to its left and right child nodes, forming a linked structure.
+
+2. Preorder traversal
+
+Q: What is preorder traversal?
+A: Visit the node first, then recursively visit the left subtree, then the right subtree.
+
+Q: Can you give an example?
+A: For a tree with root A and children B (left) and C (right), preorder traversal is A → B → C.
+
+3. Inorder traversal
+
+Q: What is inorder traversal?
+A: Visit the left subtree, then the node, then the right subtree.
+
+Q: Can you give an example?
+A: For the same tree, inorder traversal is B → A → C.
+
+4. Postorder traversal
+
+Q: What is postorder traversal?
+A: Visit the left subtree, then the right subtree, then the node.
+
+Q: Why is postorder used for expression evaluation?
+A: Because it evaluates operands before operators, which matches how expressions are computed.
+
+5. Expression trees
+
+Q: What is an expression tree?
+A: A binary tree where operators are internal nodes and operands are leaf nodes.
+
+Q: How does it represent expressions?
+A: Each subtree represents a subexpression, with the root operator applied to its children.
+
+6. Parsing infix expressions
+
+Q: How do you build an expression tree from an infix expression?
+A: By processing operands and operators using a stack while respecting precedence and parentheses.
+
+Q: What role do parentheses play?
+A: They determine grouping and ensure certain operations are performed before others.
+
+7. Postorder evaluation
+
+Q: How do you evaluate an expression tree?
+A: Recursively evaluate the left and right subtrees, then apply the operator at the current node.
+
+Q: How do you distinguish operands from operators?
+A: Operands return their value directly, while operators combine the results of their children.
+
+8. Storing mixed data in a node
+
+Q: How can a node store either an operator or an operand?
+A: By using a mechanism like a flag, union, or variant to differentiate the stored data type.
+
+9. Slicing tree floorplan
+
+Q: What is a slicing tree?
+A: A representation of how a rectangle is divided into smaller regions using cuts.
+
+Q: What do internal and leaf nodes represent?
+A: Internal nodes represent cuts, and leaf nodes represent individual rectangular regions.
+
+10. Postorder dimension computation
+
+Q: How are dimensions computed in a slicing tree?
+A: Using postorder traversal so that child dimensions are calculated before the parent.
+
+Q: What happens for horizontal vs vertical cuts?
+A: Horizontal cuts add heights and take the maximum width, while vertical cuts add widths and take the maximum height.
+
+11. STL std::stack
+
+Q: What is a stack?
+A: A data structure that follows last-in, first-out (LIFO) order.
+
+Q: What are its main operations?
+A: Adding an element (push), removing the top element (pop), and viewing the top element (top).

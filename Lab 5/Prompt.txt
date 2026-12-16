@@ -1,0 +1,45 @@
+1. Stack ADT — LIFO behavior, push, pop, top operations, and use cases
+
+Q:What are the three primary operations of a stack and what does each do?
+A:The three main operations of a stack are push, pop, and top. The push operation adds an element to the top of the stack, pop removes the top element, and top returns the value of the top element without removing it.
+
+2. Queue ADT — FIFO behavior, enqueue, dequeue, front operations, and use cases
+
+Q:What are the three basic queue operations?
+A:The three basic queue operations are enqueue, dequeue, and front. Enqueue adds an element to the back of the queue, dequeue removes the element at the front, and front returns the front element without removing it.
+
+3. Deque (double-ended queue) — insert and erase at both ends, when to use a
+deque instead of a stack or queue
+
+Q:When would you use a deque instead of a stack?
+A deque is used instead of a stack when you need to add or remove elements from both ends instead of only one end.
+
+Q:When would you use a deque instead of a queue?
+A deque is used instead of a queue when operations are required at both the front and the rear, rather than strictly following FIFO order.
+
+4. Singly linked list as a stack — node structure, dynamic allocation, how push and
+pop manipulate the head pointer
+
+Q:What fields does a node in a singly linked list contain?
+A:A node in a singly linked list contains data and a pointer to the next node.
+
+Q:Why is the head pointer used as the top of the stack?
+A:The head pointer is used as the top of the stack because it always points to the most recently inserted node.
+
+5. Circular singly linked list as a queue — how the tail pointer wraps around to the
+head, how enqueue and dequeue work at the boundaries
+
+Q:What makes a linked list circular?
+A:A linked list is circular when the last node points back to the first node instead of pointing to null.
+
+Q:Why is a tail pointer commonly used in circular queue implementations?
+A:A tail pointer is used because it makes it easier to insert new elements at the end of the queue efficiently.
+
+6. Doubly linked list as a deque — prev and next pointers, edge cases when the list is
+empty or has one node
+
+Q:What extra pointer does a doubly linked list node contain compared to a singly linked list?
+A:A doubly linked list node contains data, a pointer to the next node, and a pointer to the previous node.
+
+Q:Why is a doubly linked list well-suited for implementing a deque?
+A:A doubly linked list is well suited for implementing a deque because it allows efficient insertion and deletion from both ends.

@@ -1,0 +1,38 @@
+1. Abstract Data Types (ADT) in C — encapsulation, implementation vs. interface
+
+- What does it means by "implementation vs. interface" in the context of ADTs in C programming?
+- What are some common mistakes people or students make when implementing ADTs in their program?
+- How are encapsulation applied to ADTs in C programming and what are the benefits of using encapsulation?
+
+2. C++ class definition — structure, member variables, member functions
+
+- What is basic structure of a C++ class and how does it differ from C struct?
+- What are member variables and member functions and how do they both help define the structure and behavior of objects?
+- What role does public and private play in C++ programming
+
+3. Constructors and destructors — purpose, syntax, when they run
+
+- What is the purpose of constructors and destructors in a C++ class?
+- What kind of task does constructors and destructors handle?
+- What are some common mistakes when someone implements constructors and destructors in their code?
+
+4. const in C++ — const member functions, const parameters
+
+- What kinds of error occur when const isn't utilized properly?
+- What kind of benefits const entails when using const?
+- When's the right time to use const member functions and const parameters?
+
+
+5. Tic-Tac-Toe game logic — board representation, win detection (rows, columns,
+diagonals)
+
+- How does program detect whether the end result is either a draw or win?
+- How are rows, columns, and diagonals be used to check for win conditions?
+- How could encapsulation be helpful in creating this Tic Tac Toe game logic?
+
+6. Recursion in C++ — base case, recursive case, recursive display/search methods
+on arrays
+
+- What's the difference between recursion and iteration in C++ programming?
+- What are some common mistake that can lead to potential infinite recursion?
+- How can recursion be used to search through the array?

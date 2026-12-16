@@ -1,0 +1,85 @@
+1. Operator overloading
+
+Q: What is operator overloading in C++?
+A: Operator overloading allows you to define how operators (like +, -, <<) behave for user-defined classes.
+
+Q: What is the difference between unary and binary operators?
+A: Unary operators work on one operand (e.g., -a), while binary operators work on two operands (e.g., a + b).
+
+Q: Why is the friend keyword needed for << and >>?
+A: Because the left operand is usually ostream or istream, not your class, so the function must be outside the class and declared as a friend to access private data.
+
+2. Overloading arithmetic operators
+
+Q: How do you overload arithmetic operators like +, -, *, /?
+A: You define member or friend functions that perform the operation on object data and return the result.
+
+Q: When should you return by value vs. reference?
+A: Return by value for new objects (like a + b). Return by reference when modifying the current object (like +=).
+
+3. Overloading comparison operators
+
+Q: How do you overload == and !=?
+A: Compare corresponding data members and return true or false.
+
+Q: How do you overload = (assignment)?
+A: Copy data from one object to another, handle self-assignment, and return *this.
+
+Q: How do you overload += and -=?
+A: Modify the current object and return *this by reference.
+
+4. Overloading stream operators
+
+Q: How are operator<< and operator>> defined?
+A: As non-member (usually friend) functions that take stream objects and your class as parameters.
+
+Q: How does chaining work (e.g., cout << a << b)?
+A: Each operator returns the stream, allowing the next operation to continue.
+
+5. Imaginary (complex) number arithmetic
+
+Q: How do you add and subtract complex numbers?
+A: Add/subtract real parts and imaginary parts separately:
+(a+bi) + (c+di) = (a+c) + (b+d)i
+
+Q: How do you multiply complex numbers?
+A: (a+bi)(c+di) = (ac − bd) + (ad + bc)i
+
+Q: How do you divide complex numbers?
+A: Multiply numerator and denominator by the conjugate:
+(a+bi)/(c+di) = ((ac+bd) + (bc−ad)i) / (c²+d²)
+
+6. Polynomial representation
+
+Q: How do you store a polynomial using vector<double>?
+A: Each index represents the power of x, and the value is the coefficient (e.g., index 2 = coefficient of x²).
+
+7. Polynomial arithmetic
+
+Q: How do you add and subtract polynomials?
+A: Add/subtract corresponding coefficients of the same degree.
+
+Q: How do you multiply polynomials?
+A: Multiply each term of one polynomial with every term of the other and add results of same degree.
+
+8. Class Iterator pattern
+
+Q: Why are containers and iterators separate classes?
+A: To allow flexible traversal without exposing internal structure.
+
+Q: What do begin() and end() return?
+A: Iterators pointing to the first element and one past the last element.
+
+Q: What are sentinel nodes in a doubly linked list?
+A: Dummy nodes (header and trailer) that simplify edge cases for insertion and deletion.
+
+9. Doubly linked list operations
+
+Q: How do insert and erase work?
+A: They adjust the pointers of neighboring nodes to add or remove a node.
+
+Q: How do insertFront and insertBack work?
+A: They call the general insert function at the beginning or end.
+
+Q: How do eraseFront and eraseBack work?
+A: They call the general erase function on the first or last node.

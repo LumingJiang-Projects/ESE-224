@@ -1,0 +1,87 @@
+1. Singly linked lists — node structure, head pointer, traversal, add/remove at front
+
+What is the structure of a node in a singly linked list?
+A node in a singly linked list typically has two parts: a data field to store a value and a pointer called next that points to the next node. This structure allows dynamic storage and flexible insertion.
+
+Why do we need a head pointer in a linked list?
+The head pointer stores the address of the first node. Without it, we wouldn’t know where the list starts, making traversal or operations impossible.
+
+How would you traverse a linked list to print all its elements?
+To traverse a list, start at the head and follow each node’s next pointer until you reach nullptr, performing actions like printing the data at each node.
+
+How do you add a node at the front of a linked list? 
+To add a node at the front, create a new node, set its next to the current head, then update the head to point to the new node. This operation is O(1) time.
+
+How do you remove a node from the front of a linked list?
+To remove the front node, update the head to head->next and delete the original head to free its memory. This ensures no memory leaks.
+
+
+2. C++ class definition for linked lists — node class vs. list class, encapsulation
+
+What is the difference between a Node class and a LinkedList class?
+The Node class represents a single element with its data and pointer, while the LinkedList class manages the entire list and provides operations like insertion and deletion. Nodes don’t manage the list themselves.
+
+Why should the head pointer be private in a linked list class?
+Making the head pointer private ensures external code cannot directly change the list structure. This protects the integrity of the data and enforces encapsulation.
+
+
+
+3. Friend classes — when and why to use friend, syntax
+
+What is a friend class in C++?
+A friend class can access private and protected members of another class. This allows close collaboration between two classes without exposing internal details publicly.
+
+When would it be appropriate to declare one class as a friend of another?
+Friend classes are useful when one class needs direct access to another’s internals, such as when LinkedList needs to manipulate Node pointers efficiently.
+
+How do you declare LinkedList as a friend of Node?
+You declare it inside the Node class with the line friend class LinkedList;, which grants the LinkedList class full access to Node’s private members.
+
+
+4. Constructors and destructors — for linked lists (memory allocation/deallocation)
+
+What is the purpose of a constructor in a linked list or node?
+Constructors initialize objects with default or specified values, ensuring nodes and lists start in a consistent state.
+
+Write the constructor signature for a Node that initializes its data and sets next to nullptr.
+For example, a Node constructor could be Node(int val) : data(val), next(nullptr) {} to set the data and initialize the pointer.
+
+Why do we need a destructor in a linked list?
+Destructors are responsible for cleaning up memory when the list is no longer used, preventing leaks.
+
+
+
+5. const in C++ — const member functions, const parameters in list operations
+
+What does it mean to declare a member function as const?
+Declaring a member function const means it cannot modify any member variables of the object. This enforces read-only behavior.
+
+How would you declare a printList() function as const?
+For example, void printList() const; guarantees the function only reads the list without changing it.
+
+Why might you use const parameters in functions like addFront(const int &value)?
+Using const parameters like addFront(const int &value) ensures the function does not accidentally modify the argument and can safely accept temporary objects.
+
+
+6. Splitting a list — creating two lists from one (odd vs. even positions)
+
+How would you split a linked list into two lists containing nodes at odd and even positions?
+To split a list into odd and even positions, traverse the original list and alternate nodes between two new lists.
+
+What is the traversal logic for splitting a list?
+Keep two pointers for the new lists and move through the original list node by node, assigning each to the appropriate list based on position.
+
+How do you handle edge cases like an empty list or a list with one node?
+If the list is empty, both new lists are empty. If there is only one node, it goes to the odd list and the even list remains empty.
+
+
+7. Sorting linked lists — ordering by population, lexicographic order
+
+Why is sorting a linked list different from sorting an array?
+Sorting linked lists is different from arrays because you cannot randomly access elements, making array-based algorithms like quicksort inefficient.
+
+How would you sort a list numerically by integer values like population?
+To sort numerically, traverse the list and reorder nodes based on their integer values, using insertion sort or merge sort.
+
+How would you sort a list lexicographically by string values?
+For lexicographic sorting, compare the string values of nodes and rearrange them to follow alphabetical order.

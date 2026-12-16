@@ -1,0 +1,101 @@
+1. STL vector — what it is, how it differs from a plain C++ array, and when to prefer it
+
+Q: What is an STL vector in C++?
+A: A vector is a dynamic array from the C++ Standard Template Library that can automatically grow or shrink in size as elements are added or removed.
+
+Q: How does a vector differ from a plain C++ array?
+A: Unlike a plain array, which has a fixed size defined at compile time, a vector can resize itself at runtime and provides built-in methods for safe and convenient data manipulation.
+
+Q: When should you prefer a vector over a plain array?
+A: You should prefer a vector when you need flexibility in size, safer memory management, and access to helpful built-in functions.
+
+
+2. Vector methods — size, empty, resize, reserve, operator[], at, front, back, push_back, pop_back
+
+Q: What does the size() method do?
+A: The size() method returns the number of elements currently stored in the vector.
+
+Q: What does empty() check?
+A: The empty() method returns true if the vector has no elements and false otherwise.
+
+Q: What is the purpose of resize()?
+A: The resize() method changes the number of elements in the vector, either truncating or adding default-initialized elements.
+
+Q: What does reserve() do?
+A: The reserve() method allocates memory for a specified number of elements to improve performance by reducing reallocations.
+
+Q: How does operator[] work?
+A: The operator[] provides direct access to elements by index without bounds checking.
+
+Q: What is the difference between at() and operator[]?
+A: The at() method performs bounds checking and throws an exception if the index is invalid, making it safer than operator[].
+
+Q: What do front() and back() return?
+A: The front() method returns the first element, while back() returns the last element of the vector.
+
+Q: What does push_back() do?
+A: The push_back() method adds a new element to the end of the vector.
+
+Q: What does pop_back() do?
+A: The pop_back() method removes the last element from the vector.
+
+
+3. Bubble sort — how the algorithm works and how to implement it using a vector of integers
+
+Q: How does the bubble sort algorithm work?
+A: Bubble sort repeatedly compares adjacent elements and swaps them if they are in the wrong order, causing larger elements to “bubble up” to the end of the list.
+
+Q: How can you implement bubble sort using a vector of integers?
+A: You can use nested loops to traverse the vector, comparing and swapping adjacent elements until the vector is sorted.
+
+
+4. Statistical measures — mean, maximum, minimum, RMS, and standard deviation
+
+Q: How do you compute the mean of a list of numbers?
+A: The mean is calculated by summing all values and dividing by the number of elements.
+
+Q: How do you find the maximum and minimum values?
+A: You iterate through the list and keep track of the largest and smallest values encountered.
+
+Q: What is root-mean-square (RMS) and how is it computed?
+A: RMS is the square root of the average of the squares of the values, computed by squaring each number, averaging them, and then taking the square root.
+
+Q: How do you compute standard deviation?
+A: Standard deviation is calculated by finding the square root of the average of the squared differences between each value and the mean.
+
+
+5. STL iterators — what an iterator is, how begin() and end() work, and dereferencing
+
+Q: What is an iterator in C++?
+A: An iterator is an object that points to elements in a container and allows traversal similar to pointers.
+
+Q: How do begin() and end() work?
+A: begin() returns an iterator to the first element, while end() returns an iterator to one past the last element.
+
+Q: What does dereferencing an iterator with *p do?
+A: Dereferencing an iterator using *p accesses the value stored at the position the iterator points to.
+
+
+6. Iterator-based vector methods — vector(p,q), assign, clear, insert(p,e), erase(p), erase(p,q)
+
+Q: What does vector(p, q) do?
+A: It constructs a new vector using elements from the range defined by iterators p to q.
+
+Q: What does assign() do?
+A: The assign() method replaces the contents of a vector with elements from another range or a specified number of copies of a value.
+
+Q: What does clear() do?
+A: The clear() method removes all elements from the vector, leaving it empty.
+
+
+
+7. Coin-change counting — combinations to make $1.00
+
+Q: What is the coin-change counting problem?
+A: It involves determining how many distinct ways you can combine given coin denominations to reach a target amount.
+
+Q: How do you count combinations for $1.00 using quarters, dimes, nickels, and pennies?
+A: You can use nested loops or recursion to try all possible counts of each coin type without exceeding 100 cents and count each valid combination.
+
+Q: Why is this considered “without repetition”?
+A: Because each combination is counted only once regardless of order, meaning different arrangements of the same coins are not considered separate solutions.

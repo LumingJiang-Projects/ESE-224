@@ -1,0 +1,33 @@
+1. Singly linked lists (review) — node structure, head pointer, add/remove, traversal
+
+What is a singly linked list, and how do you add, remove, and traverse nodes?
+A singly linked list is a linear data structure where each node contains data and a pointer to the next node, with a head pointer referencing the first node. To add a node, you adjust pointers so the new node links into the list; to remove one, you relink the previous node to skip over the target node. Traversal is done by starting at the head and following next pointers until reaching nullptr.
+
+2. The two-pointer method — using pointers p1 and p2 (where p2 = p1->next) to add
+and remove nodes without losing references
+
+How does the two-pointer method (p1 and p2) help when modifying a linked list?
+The two-pointer method uses one pointer (p1) to track the current node and another (p2 = p1->next) to track the following node. This ensures you can safely update links when inserting or deleting without losing access to the rest of the list. It is especially useful when removing nodes because you always maintain a reference to the previous node.
+
+3. Alphabetical ordering in a linked list — how to insert a node in sorted order by
+comparing string titles
+
+How do you insert a node into a linked list so that it remains alphabetically sorted by title?
+You traverse the list while comparing string titles using something like title < current->title. When you find the correct position (where the new title should come before the current node), you insert the node by adjusting pointers. Special care is needed if the new node belongs at the head.
+
+4. Removing a node from a sorted list — finding the node by title and relinking
+pointers
+
+How do you remove a node by title from a sorted linked list?
+You traverse the list until you find the node whose title matches the target string. Then, you relink the previous node’s next pointer to skip over the node being removed. If the node is at the head, you update the head pointer to the next node.
+
+5. C++ templates — template <typename E>, template classes and methods, use
+cases
+
+What is template <typename E> and why is it useful?
+template <typename E> allows you to create a generic class or function that works with any data type. Instead of rewriting the same linked list code for int, double, or string, you write it once and reuse it. This improves code flexibility and reusability.
+
+6. Friend classes — how the node class grants access to the list class
+
+What is a friend class, and why would a node class make a list class its friend?
+A friend class is granted access to the private and protected members of another class. In a linked list, the Node class may declare the List class as a friend so the list can directly access node internals like data and next pointers. This allows controlled access while keeping the node’s members hidden from other classes.
